@@ -4,3 +4,8 @@ main = "src/index.js"
 compatibility_date = "2026-12-11"
 
 workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "le-tv-database"
+database_id = "5c2bae09-3a1f-4915-951f-28c701b82929"
